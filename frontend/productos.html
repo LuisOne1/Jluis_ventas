@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>PRODUCTOS</h1>
+        
+        <!-- Contenedor de botones con scroll horizontal -->
+        <div class="btn-container">
+            <a href="index.html" class="btn btn-volver">
+                ← VOLVER
+            </a>
+            
+            <a href="agregar-producto.html" class="btn btn-nuevo">
+                ➕ NUEVO PRODUCTO
+            </a>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Categoría</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="js/productos.js"></script>
+</body>
+
+</html>
