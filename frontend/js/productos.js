@@ -62,7 +62,7 @@ function obtenerProductos(){
 
 function eliminarProducto(id){
 
-    if(confirm('¿Eliminar producto?')){
+    if(confirm('¿Eliminar medicamentos?')){
 
         fetch(`${API}/productos/${id}`, {
 
